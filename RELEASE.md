@@ -27,4 +27,4 @@ First public release of BatteryHub Overlay: transparent configurable HS80 batter
 CI is a compile gate, not a hardware or graphical test. Publish source archives only unless a binary has been built and verified. Do not include config.xml, debug.log or personal paths.
 
 ## 0.4.1 follow-up
-Maintainer reported 13/13 successful v0.4.1 tests. v0.4.2 still requires a successful CI run and manual checks of live language switching, pending changes, all language layouts, persistence, tray actions and overlay behavior.
+Maintainer reported 13/13 successful v0.4.1 tests and 15/15 successful v0.4.2 tests, including compilation, live language switching, settings and tray localization, pending changes, persistence, automatic language detection, AI notice, all twelve language layouts, diagnostics, BatteryHub import, monitor positions, continuous battery readings and in-game operation. Windows CI run 51112177357 passed for the complete source and catalogs. Final documentation commit CI and publication remain separate release gates.
