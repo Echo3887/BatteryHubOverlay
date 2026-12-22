@@ -119,7 +119,6 @@
   <text key="Sprache">Language</text>
   <text key="Automatisch (Windows)">Automatic (Windows)</text>
   <text key="KI-generierte Übersetzung; Fehler möglich. Fehlende Texte erscheinen auf Englisch.">AI-generated translation; errors possible. Missing text appears in English.</text>
-  <text key="Sprachwechsel wird nach Neustart des Overlays sichtbar.">Language changes appear after restarting the overlay.</text>
   <text key="Quelle: Windows UI Automation\r\nAkku: ">Source: Windows UI Automation\r\nBattery: </text>
   <text key="%\r\nLaden: ">%\r\nCharging: </text>
   <text key="\r\nLetzte Abfrage: ">\r\nLast reading: </text>
@@ -134,4 +133,5 @@
   <text key="XML-Konfiguration|*.xml">XML configuration|*.xml</text>
   <text key="Bilddateien|*.png;*.ico">Image files|*.png;*.ico</text>
   <text key=" (laedt)"> (charging)</text>
+  <text key="Bitte zuerst Änderungen übernehmen oder abbrechen.">Please apply or cancel changes first.</text>
 </language>
