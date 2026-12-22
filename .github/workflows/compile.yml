@@ -11,6 +11,33 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - name: Validate language catalogs
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $codes = @('de','en','fr','es','it','pt','pl','nl','ru','zh','ja','ko')
+          $reference = $null
+          $source = Get-Content BatteryHubOverlay.cs -Raw -Encoding UTF8
+          foreach ($code in @('en') + @($codes | Where-Object { $_ -ne 'en' })) {
+            [xml]$doc = Get-Content "Languages/$code.xml" -Raw -Encoding UTF8
+            if ($doc.language.code -cne $code) { throw "Invalid language code: $code" }
+            $keys = [System.Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
+            foreach ($entry in $doc.language.text) {
+              if ([string]::IsNullOrWhiteSpace($entry.key) -or [string]::IsNullOrWhiteSpace($entry.InnerText)) { throw "Empty entry in $code" }
+              if (-not $keys.Add($entry.key)) { throw "Duplicate key in ${code}: $($entry.key)" }
+            }
+            if ($code -eq 'en') {
+              $reference = $keys
+              foreach ($match in [regex]::Matches($source, 'L\("((?:\\.|[^"\\])*)"\)')) {
+                if (-not $reference.Contains($match.Groups[1].Value)) { throw "Missing source key: $($match.Groups[1].Value)" }
+              }
+            } elseif (-not $reference.SetEquals($keys)) {
+              $missing = @($reference | Where-Object { -not $keys.Contains($_) })
+              $extra = @($keys | Where-Object { -not $reference.Contains($_) })
+              throw "Catalog ${code}: missing [$($missing -join ', ')]; extra [$($extra -join ', ')]"
+            }
+            Write-Host "$code : $($keys.Count) entries"
+          }
       - name: Compile with the same .NET Framework compiler as Start.cmd
         shell: cmd
         run: |
