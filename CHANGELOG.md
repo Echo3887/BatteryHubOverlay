@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1 (development)
+- Offline XML localization, automatic Windows UI language, English fallback and manual selection (restart required).
+- Twelve language catalogs; ten starter translations are incomplete and AI-generated. Manual testing pending.
+
 ## 0.4.0
 - Selective read-only BatteryHub 2.9 settings import for HS80, comparison, staged preview and paired thresholds.
 - All 21 manual import/regression checks passed on the maintainer's Windows setup.
