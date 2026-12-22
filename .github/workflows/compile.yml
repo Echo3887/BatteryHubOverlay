@@ -1,0 +1,19 @@
+name: Windows compile check
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compile:
+    runs-on: windows-2022
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile with the same .NET Framework compiler as Start.cmd
+        shell: cmd
+        run: |
+          "%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe /out:BatteryHubOverlay.exe /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:System.Xml.dll /r:"%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\WPF\UIAutomationClient.dll" /r:"%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\WPF\UIAutomationTypes.dll" /r:"%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\WPF\WindowsBase.dll" BatteryHubOverlay.cs
+          if errorlevel 1 exit /b 1
+          if not exist BatteryHubOverlay.exe exit /b 1
