@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language code="fr" aiGenerated="true">
+  <text key="Einstellungen">Paramètres</text>
+  <text key="Darstellung">Apparence</text>
+  <text key="Position">Position</text>
+  <text key="Allgemein">Général</text>
+  <text key="Diagnose">Diagnostic</text>
+  <text key="Sprache">Langue</text>
+  <text key="Automatisch (Windows)">Automatique (Windows)</text>
+  <text key="Übernehmen">Appliquer</text>
+  <text key="Abbrechen">Annuler</text>
+  <text key="Beenden">Quitter</text>
+  <text key="Position fixiert">Position verrouillée</text>
+  <text key="Anzeigeform">Style d’affichage</text>
+  <text key="Balken">Barre</text>
+  <text key="Ring">Anneau</text>
+  <text key="Nur Text">Texte seul</text>
+  <text key="Farbmodus">Mode couleur</text>
+  <text key="Nach Akkustand">Niveau de batterie</text>
+  <text key="Hersteller">Marque</text>
+  <text key="Feste Farbe">Couleur fixe</text>
+  <text key="Prozentanzeige">Pourcentage</text>
+  <text key="Prozentzeichen">Signe pour cent</text>
+  <text key="Headset-Symbol">Icône du casque</text>
+  <text key="Ladesymbol">Icône de charge</text>
+  <text key="Ladeanimation">Animation de charge</text>
+  <text key="Leuchteffekt">Lueur</text>
+  <text key="Dunkler Hintergrund">Fond sombre</text>
+  <text key="Schriftart">Police</text>
+  <text key="Gruen">Vert</text>
+  <text key="Gelb">Jaune</text>
+  <text key="Rot">Rouge</text>
+  <text key="An">Activé</text>
+  <text key="Aus">Désactivé</text>
+  <text key="Konfiguration">Configuration</text>
+  <text key="Exportieren">Exporter</text>
+  <text key="Importieren">Importer</text>
+  <text key="Zurücksetzen">Réinitialiser</text>
+  <text key="Alle auswählen">Tout sélectionner</text>
+  <text key="Keine auswählen">Tout désélectionner</text>
+  <text key="Auswahl übernehmen">Valider la sélection</text>
+  <text key="KI-generierte Übersetzung; Fehler möglich. Fehlende Texte erscheinen auf Englisch.">Traduction générée par IA ; erreurs possibles. Textes manquants en anglais.</text>
+</language>
