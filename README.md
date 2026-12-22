@@ -55,17 +55,17 @@ Open **Allgemein → BatteryHub-Integration**. Select compatible settings, revie
 - No data: check BatteryHub, the visible native HS80 tray icon and the overlay's Diagnose page. The reader matches the HS80 tooltip name and English/German charging labels; other devices, languages and future BatteryHub versions are not guaranteed.
 - The overlay is a normal layered desktop window; exclusive fullscreen games, protected video, secure desktops and some compositor configurations may hide it. Borderless/windowed games are recommended. Fullscreen suppression is a foreground-window geometry heuristic, not video detection.
 - Monitor changes and mixed DPI setups may require repositioning or reopening settings. Keep at least one monitor selected.
-- Native WinForms theme rendering may vary by Windows build. German is the original UI language; English and ten additional AI-generated starter translations are available. Missing entries fall back to English. Some native dialogs and diagnostic text may remain untranslated.
+- Native WinForms theme rendering may vary by Windows build. German is the original UI language; English and ten additional AI-generated translations are available. Missing entries fall back to English. Native Windows dialogs and raw diagnostic data may remain in the system language.
 - Configuration and debug.log are stored beside the executable. Logs contain local diagnostic information including tooltip text and paths; review before sharing. The log is truncated by deletion when it exceeds roughly 1 MB.
 - The app is unsigned. No telemetry or network requests are implemented in the overlay itself. BatteryHub is a separate application with its own behavior.
 - To uninstall, disable Windows autostart in the overlay, exit it and remove its folder (back up config.xml if desired).
 
 ## Build and verification
 
-Start.cmd and Update.cmd use the built-in Framework64 v4.0.30319 compiler and Windows Forms, Drawing, XML and WPF UI Automation assemblies. CI checks compilation only; it cannot validate live headset readings, monitor behavior or game compatibility. See [RELEASE.md](RELEASE.md) for the manual release gate.
+Start.cmd and Update.cmd use the built-in Framework64 v4.0.30319 compiler and Windows Forms, Drawing, XML and WPF UI Automation assemblies. CI validates XML catalog keys and checks compilation; it cannot validate live headset readings, monitor behavior or game compatibility. See [RELEASE.md](RELEASE.md) for the manual release gate.
 
 Independent project; not affiliated with BatteryHub or Corsair. BatteryHub remains a separate dependency. Licensed under the [MIT License](LICENSE).
 
-## Languages (0.4.1 development)
+## Languages (0.4.2)
 
-Select a language in General / Allgemein → Language / Sprache, then restart the overlay. Automatic uses Windows UI culture, with English fallback. Keep the Languages folder beside the executable. German is the original language; English, French, Spanish, Italian, Portuguese, Polish, Dutch, Russian, Simplified Chinese and Japanese and Korean catalogs are AI-generated. The ten additional catalogs are partial and need review; no online translation service is used. XML catalogs use original German strings as keys. Version 0.4.1 requires manual regression testing before release.
+Select a language in General / Allgemein → Language / Sprache. The settings window and tray menu are rebuilt without restarting the overlay. Apply or discard pending appearance changes first. Automatic uses Windows UI culture, with English fallback. Keep the Languages folder beside the executable. German is the original language; English, French, Spanish, Italian, Portuguese, Polish, Dutch, Russian, Simplified Chinese, Japanese and Korean are AI-generated translations and may contain errors. XML catalogs use original German strings as keys. CI checks all twelve catalogs for missing, extra, duplicate and empty keys and checks source references. Native Windows dialogs and raw diagnostic values are not localized by the overlay. Manual v0.4.2 regression testing remains required.
