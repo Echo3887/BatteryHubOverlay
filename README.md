@@ -10,7 +10,7 @@ Independent Windows desktop and in-game battery overlay for the **Corsair HS80 R
 - Bar, ring or text-only layout; configurable fonts, colors, thresholds, opacity, outlines, glow, background and PNG/ICO device icon.
 - Single or multiple monitors, clickable monitor map, shared relative or individual positions, position locking and reset.
 - Optional suppression when the foreground window covers a monitor.
-- German settings interface with light/dark theme, live preview and Apply enabled only for pending appearance changes.
+- Localized settings interface with light/dark theme, live preview and Apply enabled only for pending appearance changes.
 - Windows autostart, XML configuration export/import/reset and live diagnostics.
 - Selective BatteryHub 2.9 settings import with comparison and preview. Changes are staged until OK or Apply.
 - One shared UI Automation polling worker (approximately every two seconds), no additional USB polling, game injection or game hooks.
@@ -55,7 +55,7 @@ Open **Allgemein → BatteryHub-Integration**. Select compatible settings, revie
 - No data: check BatteryHub, the visible native HS80 tray icon and the overlay's Diagnose page. The reader matches the HS80 tooltip name and English/German charging labels; other devices, languages and future BatteryHub versions are not guaranteed.
 - The overlay is a normal layered desktop window; exclusive fullscreen games, protected video, secure desktops and some compositor configurations may hide it. Borderless/windowed games are recommended. Fullscreen suppression is a foreground-window geometry heuristic, not video detection.
 - Monitor changes and mixed DPI setups may require repositioning or reopening settings. Keep at least one monitor selected.
-- Native WinForms theme rendering may vary by Windows build. UI is currently German.
+- Native WinForms theme rendering may vary by Windows build. German is the original UI language; English and ten additional AI-generated starter translations are available. Missing entries fall back to English. Some native dialogs and diagnostic text may remain untranslated.
 - Configuration and debug.log are stored beside the executable. Logs contain local diagnostic information including tooltip text and paths; review before sharing. The log is truncated by deletion when it exceeds roughly 1 MB.
 - The app is unsigned. No telemetry or network requests are implemented in the overlay itself. BatteryHub is a separate application with its own behavior.
 - To uninstall, disable Windows autostart in the overlay, exit it and remove its folder (back up config.xml if desired).
@@ -65,3 +65,7 @@ Open **Allgemein → BatteryHub-Integration**. Select compatible settings, revie
 Start.cmd and Update.cmd use the built-in Framework64 v4.0.30319 compiler and Windows Forms, Drawing, XML and WPF UI Automation assemblies. CI checks compilation only; it cannot validate live headset readings, monitor behavior or game compatibility. See [RELEASE.md](RELEASE.md) for the manual release gate.
 
 Independent project; not affiliated with BatteryHub or Corsair. BatteryHub remains a separate dependency. Licensed under the [MIT License](LICENSE).
+
+## Languages (0.4.1 development)
+
+Select a language in General / Allgemein → Language / Sprache, then restart the overlay. Automatic uses Windows UI culture, with English fallback. Keep the Languages folder beside the executable. German is the original language; English, French, Spanish, Italian, Portuguese, Polish, Dutch, Russian, Simplified Chinese and Japanese and Korean catalogs are AI-generated. The ten additional catalogs are partial and need review; no online translation service is used. XML catalogs use original German strings as keys. Version 0.4.1 requires manual regression testing before release.
