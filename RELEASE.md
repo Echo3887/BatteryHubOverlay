@@ -5,7 +5,7 @@
 - [x] Maintainer reported 21/21 successful v0.4.0 manual tests, including compilation, import, persistence, themes and overlay operation.
 - [x] Document installation, features, privacy and limitations.
 - [ ] Verify a successful Windows CI run for the release commit.
-- [ ] Decide repository license before distributing binaries or inviting redistribution.
+- [x] MIT license selected and added.
 - [ ] Optional: add maintainer-approved screenshots with personal paths redacted.
 - [ ] Create tag v0.4.0 and publish GitHub release after review.
 
@@ -18,7 +18,7 @@ The tested application source is intentionally unchanged for this documentation 
 - Fullscreen detection uses foreground window bounds, not actual exclusive fullscreen or video state.
 - Settings UI and rendering are in one compilation unit; future refactoring should preserve the C# compiler workflow.
 - Debug log records tooltip changes and errors and deletes the file after approximately 1 MB. Avoid sharing logs without reviewing them.
-- No license file was present during review; do not assume an open-source license.
+- MIT license added after review.
 
 ## Suggested release notes
 
