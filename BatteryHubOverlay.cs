@@ -235,7 +235,7 @@ class Overlay:Form {
  var languageCodes=new[]{"auto","de","en","fr","es","it","pt","pl","nl","ru","zh","ja","ko"};
  var languageChoice=new SettingsDesign.Combo{Width=280};languageChoice.Items.AddRange(new object[]{L("Automatisch (Windows)"),"Deutsch","English","Français","Español","Italiano","Português","Polski","Nederlands","Русский","简体中文","日本語","한국어"});languageChoice.SelectedIndex=Math.Max(0,Array.IndexOf(languageCodes,c.Language));gp.Controls.Add(languageChoice);
  gp.Controls.Add(new Label{Text=L("KI-generierte Übersetzung; Fehler möglich. Fehlende Texte erscheinen auf Englisch."),AutoSize=true,MaximumSize=new Size(400,0)});
- gp.Controls.Add(new Label{Text=L("Sprachwechsel wird nach Schließen und erneutem Öffnen der Einstellungen sichtbar."),AutoSize=true,MaximumSize=new Size(400,0)});
+ gp.Controls.Add(new Label{Text=L("Sprachwechsel wird nach Neustart des Overlays sichtbar."),AutoSize=true,MaximumSize=new Size(400,0)});
  languageChoice.SelectedIndexChanged+=(sender,args)=>{c.Language=languageCodes[languageChoice.SelectedIndex];Save();MessageBox.Show(f,"Language saved. Restart the overlay to update all menus. / Sprache gespeichert. Overlay neu starten.");};
  sectionHeading(gp,L("Programm"));
  var startup=new SettingsDesign.Switch{Text=L("Mit Windows starten"),AutoSize=true,Checked=AutoEnabled()};gp.Controls.Add(startup);startup.CheckedChanged+=(a,b)=>{if(startup.Checked!=AutoEnabled())trayAction(L("Windows-Autostart"));};
