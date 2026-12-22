@@ -25,3 +25,6 @@ The tested application source is intentionally unchanged for this documentation 
 First public release of BatteryHub Overlay: transparent configurable HS80 battery overlay, multi-monitor positioning, dark/light settings, XML configuration and selective BatteryHub 2.9 import. Tested on Windows 11 with BatteryHub Taskbar 2.9.0. Source build via Start.cmd; no additional USB polling or game injection. See README for requirements and limitations.
 
 CI is a compile gate, not a hardware or graphical test. Publish source archives only unless a binary has been built and verified. Do not include config.xml, debug.log or personal paths.
+
+## 0.4.1 follow-up
+Release deferred pending localization completion, layout and persistence tests. Previous 0.4.0 manual results do not cover the new code.
