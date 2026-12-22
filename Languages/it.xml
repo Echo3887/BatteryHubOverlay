@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language code="it" aiGenerated="true">
+  <text key="Einstellungen">Impostazioni</text>
+  <text key="Darstellung">Aspetto</text>
+  <text key="Position">Posizione</text>
+  <text key="Allgemein">Generale</text>
+  <text key="Diagnose">Diagnostica</text>
+  <text key="Sprache">Lingua</text>
+  <text key="Automatisch (Windows)">Automatico (Windows)</text>
+  <text key="Übernehmen">Applica</text>
+  <text key="Abbrechen">Annulla</text>
+  <text key="Beenden">Esci</text>
+  <text key="Position fixiert">Posizione bloccata</text>
+  <text key="Anzeigeform">Stile di visualizzazione</text>
+  <text key="Balken">Barra</text>
+  <text key="Ring">Anello</text>
+  <text key="Nur Text">Solo testo</text>
+  <text key="Farbmodus">Modalità colore</text>
+  <text key="Nach Akkustand">Livello batteria</text>
+  <text key="Hersteller">Marca</text>
+  <text key="Feste Farbe">Colore fisso</text>
+  <text key="Prozentanzeige">Percentuale</text>
+  <text key="Prozentzeichen">Simbolo percentuale</text>
+  <text key="Headset-Symbol">Icona cuffie</text>
+  <text key="Ladesymbol">Icona di ricarica</text>
+  <text key="Ladeanimation">Animazione di ricarica</text>
+  <text key="Leuchteffekt">Bagliore</text>
+  <text key="Dunkler Hintergrund">Sfondo scuro</text>
+  <text key="Schriftart">Carattere</text>
+  <text key="Gruen">Verde</text>
+  <text key="Gelb">Giallo</text>
+  <text key="Rot">Rosso</text>
+  <text key="An">Attivo</text>
+  <text key="Aus">Disattivo</text>
+  <text key="Konfiguration">Configurazione</text>
+  <text key="Exportieren">Esporta</text>
+  <text key="Importieren">Importa</text>
+  <text key="Zurücksetzen">Ripristina</text>
+  <text key="Alle auswählen">Seleziona tutto</text>
+  <text key="Keine auswählen">Deseleziona tutto</text>
+  <text key="Auswahl übernehmen">Conferma selezione</text>
+  <text key="KI-generierte Übersetzung; Fehler möglich. Fehlende Texte erscheinen auf Englisch.">Traduzione generata da IA; possibili errori. Testi mancanti in inglese.</text>
+</language>
