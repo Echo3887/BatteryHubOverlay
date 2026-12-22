@@ -1,6 +1,12 @@
 # Changelog
 
-## 0.4.1 (development)
+## 0.4.2 (development)
+- Complete reference-key coverage in twelve offline XML catalogs; AI translations require linguistic review.
+- Switch language without restarting the overlay; rebuild settings and tray menu and protect pending appearance changes.
+- CI validates language catalogs and source keys before compiling.
+- Manual regression testing pending.
+
+## 0.4.1
 - Offline XML localization, automatic Windows UI language, English fallback and manual selection (restart required).
 - Twelve language catalogs; ten starter translations are incomplete and AI-generated. Manual testing pending.
 
