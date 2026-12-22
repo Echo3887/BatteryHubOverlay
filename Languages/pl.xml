@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language code="pl" aiGenerated="true">
+  <text key="Einstellungen">Ustawienia</text>
+  <text key="Darstellung">Wygląd</text>
+  <text key="Position">Pozycja</text>
+  <text key="Allgemein">Ogólne</text>
+  <text key="Diagnose">Diagnostyka</text>
+  <text key="Sprache">Język</text>
+  <text key="Automatisch (Windows)">Automatycznie (Windows)</text>
+  <text key="Übernehmen">Zastosuj</text>
+  <text key="Abbrechen">Anuluj</text>
+  <text key="Beenden">Zakończ</text>
+  <text key="Position fixiert">Pozycja zablokowana</text>
+  <text key="Anzeigeform">Styl wyświetlania</text>
+  <text key="Balken">Pasek</text>
+  <text key="Ring">Pierścień</text>
+  <text key="Nur Text">Tylko tekst</text>
+  <text key="Farbmodus">Tryb kolorów</text>
+  <text key="Nach Akkustand">Poziom baterii</text>
+  <text key="Hersteller">Marka</text>
+  <text key="Feste Farbe">Stały kolor</text>
+  <text key="Prozentanzeige">Procent</text>
+  <text key="Prozentzeichen">Znak procentu</text>
+  <text key="Headset-Symbol">Ikona słuchawek</text>
+  <text key="Ladesymbol">Ikona ładowania</text>
+  <text key="Ladeanimation">Animacja ładowania</text>
+  <text key="Leuchteffekt">Poświata</text>
+  <text key="Dunkler Hintergrund">Ciemne tło</text>
+  <text key="Schriftart">Czcionka</text>
+  <text key="Gruen">Zielony</text>
+  <text key="Gelb">Żółty</text>
+  <text key="Rot">Czerwony</text>
+  <text key="An">Wł.</text>
+  <text key="Aus">Wył.</text>
+  <text key="Konfiguration">Konfiguracja</text>
+  <text key="Exportieren">Eksportuj</text>
+  <text key="Importieren">Importuj</text>
+  <text key="Zurücksetzen">Resetuj</text>
+  <text key="Alle auswählen">Zaznacz wszystko</text>
+  <text key="Keine auswählen">Odznacz wszystko</text>
+  <text key="Auswahl übernehmen">Zatwierdź wybór</text>
+  <text key="KI-generierte Übersetzung; Fehler möglich. Fehlende Texte erscheinen auf Englisch.">Tłumaczenie AI; możliwe błędy. Brakujące teksty po angielsku.</text>
+</language>
