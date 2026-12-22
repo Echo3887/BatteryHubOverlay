@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language code="zh" aiGenerated="true">
+  <text key="Einstellungen">设置</text>
+  <text key="Darstellung">外观</text>
+  <text key="Position">位置</text>
+  <text key="Allgemein">常规</text>
+  <text key="Diagnose">诊断</text>
+  <text key="Sprache">语言</text>
+  <text key="Automatisch (Windows)">自动 (Windows)</text>
+  <text key="Übernehmen">应用</text>
+  <text key="Abbrechen">取消</text>
+  <text key="Beenden">退出</text>
+  <text key="Position fixiert">锁定位置</text>
+  <text key="Anzeigeform">显示样式</text>
+  <text key="Balken">条形</text>
+  <text key="Ring">圆环</text>
+  <text key="Nur Text">仅文本</text>
+  <text key="Farbmodus">颜色模式</text>
+  <text key="Nach Akkustand">电量</text>
+  <text key="Hersteller">品牌</text>
+  <text key="Feste Farbe">固定颜色</text>
+  <text key="Prozentanzeige">百分比</text>
+  <text key="Prozentzeichen">百分号</text>
+  <text key="Headset-Symbol">耳机图标</text>
+  <text key="Ladesymbol">充电图标</text>
+  <text key="Ladeanimation">充电动画</text>
+  <text key="Leuchteffekt">发光</text>
+  <text key="Dunkler Hintergrund">深色背景</text>
+  <text key="Schriftart">字体</text>
+  <text key="Gruen">绿色</text>
+  <text key="Gelb">黄色</text>
+  <text key="Rot">红色</text>
+  <text key="An">开</text>
+  <text key="Aus">关</text>
+  <text key="Konfiguration">配置</text>
+  <text key="Exportieren">导出</text>
+  <text key="Importieren">导入</text>
+  <text key="Zurücksetzen">重置</text>
+  <text key="Alle auswählen">全选</text>
+  <text key="Keine auswählen">取消全选</text>
+  <text key="Auswahl übernehmen">应用选择</text>
+  <text key="KI-generierte Übersetzung; Fehler möglich. Fehlende Texte erscheinen auf Englisch.">AI 生成翻译，可能有误。缺失文本使用英语。</text>
+</language>
