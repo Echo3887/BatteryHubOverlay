@@ -1,4 +1,4 @@
-# v0.4.0 release preparation
+# v0.4.2 release preparation
 
 ## Release gate
 
@@ -7,7 +7,7 @@
 - [ ] Verify a successful Windows CI run for the release commit.
 - [x] MIT license selected and added.
 - [ ] Optional: add maintainer-approved screenshots with personal paths redacted.
-- [ ] Create tag v0.4.0 and publish GitHub release after review.
+- [ ] Create tag v0.4.2 and publish GitHub release after review.
 
 ## Static review findings / follow-up
 
@@ -27,4 +27,4 @@ First public release of BatteryHub Overlay: transparent configurable HS80 batter
 CI is a compile gate, not a hardware or graphical test. Publish source archives only unless a binary has been built and verified. Do not include config.xml, debug.log or personal paths.
 
 ## 0.4.1 follow-up
-Release deferred pending localization completion, layout and persistence tests. Previous 0.4.0 manual results do not cover the new code.
+Maintainer reported 13/13 successful v0.4.1 tests. v0.4.2 still requires a successful CI run and manual checks of live language switching, pending changes, all language layouts, persistence, tray actions and overlay behavior.
