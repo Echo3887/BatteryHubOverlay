@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language code="ru" aiGenerated="true">
+  <text key="Einstellungen">Настройки</text>
+  <text key="Darstellung">Внешний вид</text>
+  <text key="Position">Положение</text>
+  <text key="Allgemein">Общие</text>
+  <text key="Diagnose">Диагностика</text>
+  <text key="Sprache">Язык</text>
+  <text key="Automatisch (Windows)">Автоматически (Windows)</text>
+  <text key="Übernehmen">Применить</text>
+  <text key="Abbrechen">Отмена</text>
+  <text key="Beenden">Выход</text>
+  <text key="Position fixiert">Положение закреплено</text>
+  <text key="Anzeigeform">Стиль отображения</text>
+  <text key="Balken">Полоса</text>
+  <text key="Ring">Кольцо</text>
+  <text key="Nur Text">Только текст</text>
+  <text key="Farbmodus">Режим цвета</text>
+  <text key="Nach Akkustand">Уровень заряда</text>
+  <text key="Hersteller">Бренд</text>
+  <text key="Feste Farbe">Фиксированный цвет</text>
+  <text key="Prozentanzeige">Проценты</text>
+  <text key="Prozentzeichen">Знак процента</text>
+  <text key="Headset-Symbol">Значок гарнитуры</text>
+  <text key="Ladesymbol">Значок зарядки</text>
+  <text key="Ladeanimation">Анимация зарядки</text>
+  <text key="Leuchteffekt">Свечение</text>
+  <text key="Dunkler Hintergrund">Тёмный фон</text>
+  <text key="Schriftart">Шрифт</text>
+  <text key="Gruen">Зелёный</text>
+  <text key="Gelb">Жёлтый</text>
+  <text key="Rot">Красный</text>
+  <text key="An">Вкл.</text>
+  <text key="Aus">Выкл.</text>
+  <text key="Konfiguration">Конфигурация</text>
+  <text key="Exportieren">Экспорт</text>
+  <text key="Importieren">Импорт</text>
+  <text key="Zurücksetzen">Сбросить</text>
+  <text key="Alle auswählen">Выбрать всё</text>
+  <text key="Keine auswählen">Снять выбор</text>
+  <text key="Auswahl übernehmen">Принять выбор</text>
+  <text key="KI-generierte Übersetzung; Fehler möglich. Fehlende Texte erscheinen auf Englisch.">Перевод ИИ; возможны ошибки. Недостающие тексты на английском.</text>
+</language>
