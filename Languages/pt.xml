@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language code="pt" aiGenerated="true">
+  <text key="Einstellungen">Configurações</text>
+  <text key="Darstellung">Aparência</text>
+  <text key="Position">Posição</text>
+  <text key="Allgemein">Geral</text>
+  <text key="Diagnose">Diagnóstico</text>
+  <text key="Sprache">Idioma</text>
+  <text key="Automatisch (Windows)">Automático (Windows)</text>
+  <text key="Übernehmen">Aplicar</text>
+  <text key="Abbrechen">Cancelar</text>
+  <text key="Beenden">Sair</text>
+  <text key="Position fixiert">Posição bloqueada</text>
+  <text key="Anzeigeform">Estilo de exibição</text>
+  <text key="Balken">Barra</text>
+  <text key="Ring">Anel</text>
+  <text key="Nur Text">Só texto</text>
+  <text key="Farbmodus">Modo de cor</text>
+  <text key="Nach Akkustand">Nível da bateria</text>
+  <text key="Hersteller">Marca</text>
+  <text key="Feste Farbe">Cor fixa</text>
+  <text key="Prozentanzeige">Percentagem</text>
+  <text key="Prozentzeichen">Símbolo de percentagem</text>
+  <text key="Headset-Symbol">Ícone dos auscultadores</text>
+  <text key="Ladesymbol">Ícone de carregamento</text>
+  <text key="Ladeanimation">Animação de carregamento</text>
+  <text key="Leuchteffekt">Brilho</text>
+  <text key="Dunkler Hintergrund">Fundo escuro</text>
+  <text key="Schriftart">Tipo de letra</text>
+  <text key="Gruen">Verde</text>
+  <text key="Gelb">Amarelo</text>
+  <text key="Rot">Vermelho</text>
+  <text key="An">Ligado</text>
+  <text key="Aus">Desligado</text>
+  <text key="Konfiguration">Configuração</text>
+  <text key="Exportieren">Exportar</text>
+  <text key="Importieren">Importar</text>
+  <text key="Zurücksetzen">Repor</text>
+  <text key="Alle auswählen">Selecionar tudo</text>
+  <text key="Keine auswählen">Desmarcar tudo</text>
+  <text key="Auswahl übernehmen">Aplicar seleção</text>
+  <text key="KI-generierte Übersetzung; Fehler möglich. Fehlende Texte erscheinen auf Englisch.">Tradução gerada por IA; possíveis erros. Textos em falta em inglês.</text>
+</language>
