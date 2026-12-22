@@ -1,6 +1,6 @@
 # BatteryHub Overlay
 
-Independent Windows desktop and in-game battery overlay for the **Corsair HS80 RGB Wireless** (non-MAX), using [BatteryHub Taskbar](https://github.com/ferloom/Wireless-Device-Battery-Monitor). Version 0.4.0 was manually tested on Windows 11 with BatteryHub Taskbar 2.9.0.
+Independent Windows desktop and in-game battery overlay for the **Corsair HS80 RGB Wireless** (non-MAX), using [BatteryHub Taskbar](https://github.com/ferloom/Wireless-Device-Battery-Monitor). Version 0.4.2 was manually tested on Windows 11 with BatteryHub Taskbar 2.9.0.
 
 [Build checks](https://github.com/Echo3887/BatteryHubOverlay/actions) · [Changelog](CHANGELOG.md) · [Release checklist](RELEASE.md)
 
@@ -68,4 +68,4 @@ Independent project; not affiliated with BatteryHub or Corsair. BatteryHub remai
 
 ## Languages (0.4.2)
 
-Select a language in General / Allgemein → Language / Sprache. The settings window and tray menu are rebuilt without restarting the overlay. Apply or discard pending appearance changes first. Automatic uses Windows UI culture, with English fallback. Keep the Languages folder beside the executable. German is the original language; English, French, Spanish, Italian, Portuguese, Polish, Dutch, Russian, Simplified Chinese, Japanese and Korean are AI-generated translations and may contain errors. XML catalogs use original German strings as keys. CI checks all twelve catalogs for missing, extra, duplicate and empty keys and checks source references. Native Windows dialogs and raw diagnostic values are not localized by the overlay. Manual v0.4.2 regression testing remains required.
+Select a language in General / Allgemein → Language / Sprache. The settings window and tray menu are rebuilt without restarting the overlay. Apply or discard pending appearance changes first. Automatic uses Windows UI culture, with English fallback. Keep the Languages folder beside the executable. German is the original language; English, French, Spanish, Italian, Portuguese, Polish, Dutch, Russian, Simplified Chinese, Japanese and Korean are AI-generated translations and may contain errors. XML catalogs use original German strings as keys. CI checks all twelve catalogs for missing, extra, duplicate and empty keys and checks source references. Native Windows dialogs and raw diagnostic values are not localized by the overlay. All 15 maintainer regression checks for v0.4.2 passed.
