@@ -64,4 +64,4 @@ Open **Allgemein → BatteryHub-Integration**. Select compatible settings, revie
 
 Start.cmd and Update.cmd use the built-in Framework64 v4.0.30319 compiler and Windows Forms, Drawing, XML and WPF UI Automation assemblies. CI checks compilation only; it cannot validate live headset readings, monitor behavior or game compatibility. See [RELEASE.md](RELEASE.md) for the manual release gate.
 
-Independent project; not affiliated with BatteryHub or Corsair. BatteryHub remains a separate dependency. No license grant is implied by this repository's public visibility.
+Independent project; not affiliated with BatteryHub or Corsair. BatteryHub remains a separate dependency. Licensed under the [MIT License](LICENSE).
