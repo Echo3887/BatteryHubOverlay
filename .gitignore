@@ -1,0 +1,10 @@
+*.exe
+*.pdb
+config.xml
+config.xml.*
+*.log
+*.log.*
+*.tmp
+bin/
+obj/
+.vs/
