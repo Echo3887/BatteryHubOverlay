@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language code="es" aiGenerated="true">
+  <text key="Einstellungen">Ajustes</text>
+  <text key="Darstellung">Apariencia</text>
+  <text key="Position">Posición</text>
+  <text key="Allgemein">General</text>
+  <text key="Diagnose">Diagnóstico</text>
+  <text key="Sprache">Idioma</text>
+  <text key="Automatisch (Windows)">Automático (Windows)</text>
+  <text key="Übernehmen">Aplicar</text>
+  <text key="Abbrechen">Cancelar</text>
+  <text key="Beenden">Salir</text>
+  <text key="Position fixiert">Posición bloqueada</text>
+  <text key="Anzeigeform">Estilo de visualización</text>
+  <text key="Balken">Barra</text>
+  <text key="Ring">Anillo</text>
+  <text key="Nur Text">Solo texto</text>
+  <text key="Farbmodus">Modo de color</text>
+  <text key="Nach Akkustand">Nivel de batería</text>
+  <text key="Hersteller">Marca</text>
+  <text key="Feste Farbe">Color fijo</text>
+  <text key="Prozentanzeige">Porcentaje</text>
+  <text key="Prozentzeichen">Signo de porcentaje</text>
+  <text key="Headset-Symbol">Icono de auriculares</text>
+  <text key="Ladesymbol">Icono de carga</text>
+  <text key="Ladeanimation">Animación de carga</text>
+  <text key="Leuchteffekt">Resplandor</text>
+  <text key="Dunkler Hintergrund">Fondo oscuro</text>
+  <text key="Schriftart">Fuente</text>
+  <text key="Gruen">Verde</text>
+  <text key="Gelb">Amarillo</text>
+  <text key="Rot">Rojo</text>
+  <text key="An">Activado</text>
+  <text key="Aus">Desactivado</text>
+  <text key="Konfiguration">Configuración</text>
+  <text key="Exportieren">Exportar</text>
+  <text key="Importieren">Importar</text>
+  <text key="Zurücksetzen">Restablecer</text>
+  <text key="Alle auswählen">Seleccionar todo</text>
+  <text key="Keine auswählen">Deseleccionar todo</text>
+  <text key="Auswahl übernehmen">Aplicar selección</text>
+  <text key="KI-generierte Übersetzung; Fehler möglich. Fehlende Texte erscheinen auf Englisch.">Traducción generada por IA; puede contener errores. Textos faltantes en inglés.</text>
+</language>
