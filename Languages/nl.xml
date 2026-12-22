@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language code="nl" aiGenerated="true">
+  <text key="Einstellungen">Instellingen</text>
+  <text key="Darstellung">Weergave</text>
+  <text key="Position">Positie</text>
+  <text key="Allgemein">Algemeen</text>
+  <text key="Diagnose">Diagnose</text>
+  <text key="Sprache">Taal</text>
+  <text key="Automatisch (Windows)">Automatisch (Windows)</text>
+  <text key="Übernehmen">Toepassen</text>
+  <text key="Abbrechen">Annuleren</text>
+  <text key="Beenden">Afsluiten</text>
+  <text key="Position fixiert">Positie vergrendeld</text>
+  <text key="Anzeigeform">Weergavestijl</text>
+  <text key="Balken">Balk</text>
+  <text key="Ring">Ring</text>
+  <text key="Nur Text">Alleen tekst</text>
+  <text key="Farbmodus">Kleurmodus</text>
+  <text key="Nach Akkustand">Batterijniveau</text>
+  <text key="Hersteller">Merk</text>
+  <text key="Feste Farbe">Vaste kleur</text>
+  <text key="Prozentanzeige">Percentage</text>
+  <text key="Prozentzeichen">Procentteken</text>
+  <text key="Headset-Symbol">Headsetpictogram</text>
+  <text key="Ladesymbol">Laadpictogram</text>
+  <text key="Ladeanimation">Laadanimatie</text>
+  <text key="Leuchteffekt">Gloed</text>
+  <text key="Dunkler Hintergrund">Donkere achtergrond</text>
+  <text key="Schriftart">Lettertype</text>
+  <text key="Gruen">Groen</text>
+  <text key="Gelb">Geel</text>
+  <text key="Rot">Rood</text>
+  <text key="An">Aan</text>
+  <text key="Aus">Uit</text>
+  <text key="Konfiguration">Configuratie</text>
+  <text key="Exportieren">Exporteren</text>
+  <text key="Importieren">Importeren</text>
+  <text key="Zurücksetzen">Herstellen</text>
+  <text key="Alle auswählen">Alles selecteren</text>
+  <text key="Keine auswählen">Niets selecteren</text>
+  <text key="Auswahl übernehmen">Selectie toepassen</text>
+  <text key="KI-generierte Übersetzung; Fehler möglich. Fehlende Texte erscheinen auf Englisch.">AI-vertaling; fouten mogelijk. Ontbrekende teksten in het Engels.</text>
+</language>
